@@ -1,8 +1,8 @@
 ### Installing the tool
 
 The tool needs to be installed in the following location:  
-bin/kano-vnc usr/bin  
-share/* usr/share/kano-vnc  
+`bin/kano-vnc` -> `usr/bin`  
+`share/*` -> `usr/share/kano-vnc`  
 
 ### kano-vnc
 Located in bin folder.
