@@ -6,11 +6,15 @@ This is an example of how it works:
 
 1) Launch VNC server (accessible from Apps)
 
+![](http://i58.tinypic.com/315y70k.png)
+
 2) Select a password (6 to 8 characters long)
 
 ![](http://i61.tinypic.com/2wqd7ir.png)
 
 3) Now the server is running. Make a note of you ip address
+
+![](http://i61.tinypic.com/ajlzbc.jpg)
 
 4) Go into another device (PC, Mac, laptop, tablet, smartphone...) and open a VNC client
 
